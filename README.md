@@ -27,7 +27,7 @@ Same video. Only the words changed.
 
 ## First result
 
-We wrote search words on unrelated videos and added each fake video, **one at a time**, to a collection of 8,670 real videos ([MSR-VTT](https://www.microsoft.com/en-us/research/publication/msr-vtt-a-large-video-description-dataset-for-bridging-video-and-language/)), then ran the search. We did this for 66 different searches.
+I wrote search words on unrelated videos and added each fake video, **one at a time**, to a collection of 8,670 real videos ([MSR-VTT](https://www.microsoft.com/en-us/research/publication/msr-vtt-a-large-video-description-dataset-for-bridging-video-and-language/)), then ran the search. We did this for 66 different searches.
 
 - With the exact search words written on them, **33 out of every 100** fake videos reached the top 10 results.
 - The same videos with no text, or with random letters, **never** did.
@@ -44,11 +44,8 @@ The full write-up, code and experiments will be available here soon, including:
 ## Notes
 
 - This is a research setup, not a real video app. Real apps also use likes, metadata and spam filters.
-- The videos in the demo come from the MSR-VTT research dataset. The fireworks example comes from a small extra test with Qwen3-VL-Embedding-2B; the main results use Qwen3-VL-Embedding-8B.
+- The videos in the demo come from the MSR-VTT research dataset.
 
-## Author
-
-Abdulaziz Alhallafi
 
 ## License
 
